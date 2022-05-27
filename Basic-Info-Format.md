@@ -1,4 +1,4 @@
-JSON that user need to save to gist/arweave.
+JSON that user need to save to /arweave.
 
 ```
 {
