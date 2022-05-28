@@ -6,7 +6,9 @@ JSON that user need to save to /arweave.
   "email": "leeduckgo@gmail.com",
   "about_me": "hello world!",
   "personal_abilities": "full-stack",
-  "twitter": "https://twitter.com/Web3dAppCamp", 
+  "twitter": "https://twitter.com/Web3dAppCamp",
+  "ins": "https://xxx",
+  "github": "https://github.com/leeduckgo" 
   "website": "https://noncegeek.com",
   "interesting_fields": ["elixir", "react"],
   "endpoints": {
