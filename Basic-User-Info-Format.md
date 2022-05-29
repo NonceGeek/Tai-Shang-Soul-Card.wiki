@@ -11,9 +11,9 @@ JSON that user need to save to /arweave.
   "github": "https://github.com/leeduckgo" 
   "website": "https://noncegeek.com",
   "fields": ["elixir", "react"],
-  "endpoints": {
-    "github": "https://github.com/leeduckgo"
-  },
+  "github_link": "https://github.com/leeduckgo",
+  "mirror_link": "https://xxx",
+  "design_link": "https://xxx",
   "addrs": 
   [
     {
