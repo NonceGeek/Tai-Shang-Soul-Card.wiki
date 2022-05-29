@@ -10,7 +10,7 @@ JSON that user need to save to /arweave.
   "ins": "https://xxx",
   "github": "https://github.com/leeduckgo" 
   "website": "https://noncegeek.com",
-  "interesting_fields": ["elixir", "react"],
+  "fields": ["elixir", "react"],
   "endpoints": {
     "github": "https://github.com/leeduckgo"
   },
