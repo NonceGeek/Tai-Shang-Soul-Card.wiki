@@ -14,6 +14,7 @@ JSON that user need to save to /arweave.
   "github_link": "https://github.com/leeduckgo",
   "mirror_link": "https://xxx",
   "design_link": "https://xxx",
+  "speedruns": ["ng", "offical"],
   "addrs": 
   [
     {
