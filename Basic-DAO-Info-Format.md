@@ -5,6 +5,6 @@
     "description": "it's just a cool DAO.",
     "homepage": "https://google.com",
     "template_gist_id": "xxxx",
-    "verified_erc721_contract": "xxxx"
+    "erc721_contract_for_verify_member": {"network":'',"addr":''}
 }
 ```
