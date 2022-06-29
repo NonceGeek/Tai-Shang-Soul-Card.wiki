@@ -4,6 +4,7 @@ JSON that user need to save to /arweave.
 {
   "name": "leeduckgo", 
   "email": "leeduckgo@gmail.com",
+  "avatar": "xxx",
   "about_me": "hello world!",
   "abilities": "full-stack",
   "twitter": "https://twitter.com/Web3dAppCamp",
@@ -12,7 +13,7 @@ JSON that user need to save to /arweave.
   "website": "https://noncegeek.com",
   "fields": ["elixir", "react"],
   "github_link": "https://github.com/leeduckgo",
-  "mirror_link": "https://xxx",
+  "mirror_link": true,
   "design_link": "https://xxx",
   "speedruns": ["ng", "offical"],
   "addrs": 
