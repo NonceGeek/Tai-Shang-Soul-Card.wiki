@@ -2,7 +2,8 @@
 {
     "name": "coolDAO",
     "description": "it's just a cool DAO.",
+    "homepage": "https://google.com",
     "template_gist_id": "xxxx",
-    "need_to_verify": true or false
+    "verified_erc721_contract": "xxxx"
 }
 ```
