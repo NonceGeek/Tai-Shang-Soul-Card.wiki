@@ -1,7 +1,7 @@
 ## 项目整体概览
 
 - [项目整体需求](https://r8jmm3f9xe.feishu.cn/docx/doxcnWrppg0sLxhablbXJ6kkspc)
-- [脑图](https://miro.com/app/board/uXjVPcd6bnQ=/?share_link_id=561457441071)
+- [脑图](https://r8jmm3f9xe.feishu.cn/mindnotes/bmncnMOtSuy5gYNQOEyYqfmiwKh#mindmap)
 
 ## 子任务
 
