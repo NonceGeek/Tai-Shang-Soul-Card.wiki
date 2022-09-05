@@ -3,7 +3,7 @@
 - [项目整体需求](https://r8jmm3f9xe.feishu.cn/docx/doxcnWrppg0sLxhablbXJ6kkspc)
 - [脑图](https://r8jmm3f9xe.feishu.cn/mindnotes/bmncnMOtSuy5gYNQOEyYqfmiwKh#mindmap)
 - [流程图](https://miro.com/app/board/uXjVPaHq5A8=/)
-- [设计稿](https://www.figma.com/file/r0Jp6Av4wnNgjxLzwOJXse/SoulCard?node-id=1852%3A1752)
+- [设计稿](https://www.figma.com/file/r0Jp6Av4wnNgjxLzwOJXse/SoulCard?node-id=1859%3A1798)
 
 ## 子任务
 
