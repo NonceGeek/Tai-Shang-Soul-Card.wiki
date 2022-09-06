@@ -1,9 +1,17 @@
-|   Address    | 0xBC98Fff44b9de6957515C809D5a17e311987444a                |
-| :------: | ------------------------------------------ |
-|   RPC    | http://124.251.110.210:6791                |
-| ChainID  | 300                                        |
-|   DID    | 0xa2F3F3F3bCF24A10E8c3b8A243dDfFb3575dC24C |
-| SoulCard | 0xfD79C740Acf9B8B5DE825024d8C62919374eb90A |
+|   Address   | 0xBC98Fff44b9de6957515C809D5a17e311987444a |
+| :---------: | :----------------------------------------: |
+|     RPC     |        http://124.251.110.210:6791         |
+|   ChainID   |                    300                     |
+|     DID     | 0xa2F3F3F3bCF24A10E8c3b8A243dDfFb3575dC24C |
+|  SoulCard   | 0x8B8AF2BB13f8907DE07eE94DB76Ff4980a7314fd |
+| DAOSoulCard | 0xf415aA9dF3595797F74A753bAeB1B831a316cAaF |
+
+- SoulCard
+  - TokenName：SoulCard
+  - TokenSymbol：SC
+- DAOSoulCard
+  - TokenName：DAOSoulCard
+  - TokenSymbol：DSC
 
 DID ABI
 
