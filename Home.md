@@ -5,8 +5,8 @@
     - [User](https://github.com/WeLightProject/Tai-Shang-Soul-Card/wiki/Basic-DAO-Info-Format)
 - [Contract Informations](https://github.com/WeLightProject/Tai-Shang-Soul-Card/wiki/Contract-Info)
 - [后端接口设计](https://github.com/WeLightProject/Tai-Shang-Soul-Card/wiki/%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%8F%A3%E8%AE%BE%E8%AE%A1)
-- [NonceGeek Portal as Explorer](https://github.com/WeLightProject/Tai-Shang-Soul-Card/wiki/NonceGeekDAO-Portal)
-- [Important Links For Dev](https://github.com/WeLightProject/Tai-Shang-Soul-Card/wiki/Important-Links)
+- [NonceGeek Portal as Explorer](https://github.com/WeLightProject/Tai-Shang-Soul-Card/wiki/Tai-Shang-Portal-as-Explorer)
+- [Important Links For Dev](https://github.com/WeLightProject/Tai-Shang-Soul-Card/wiki/Important-Links-for-Dev)
 
 ## 项目整体概览
 
