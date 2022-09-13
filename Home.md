@@ -6,7 +6,7 @@
 - [Contract Informations](https://github.com/WeLightProject/Tai-Shang-Soul-Card/wiki/Contract-Info)
 - [后端接口设计](https://github.com/WeLightProject/Tai-Shang-Soul-Card/wiki/%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%8F%A3%E8%AE%BE%E8%AE%A1)
 - [NonceGeek Portal as Explorer](https://github.com/WeLightProject/Tai-Shang-Soul-Card/wiki/NonceGeekDAO-Portal)
-- [Important Links For Dev](https://github.com/WeLightProject/Tai-Shang-Soul-Card/wiki/Important-Links)](https://github.com/WeLightProject/Tai-Shang-Soul-Card/wiki/Important-Links)
+- [Important Links For Dev](https://github.com/WeLightProject/Tai-Shang-Soul-Card/wiki/Important-Links)
 
 ## 项目整体概览
 
